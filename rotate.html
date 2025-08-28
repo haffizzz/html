@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Document</title>
+</head>
+<style>
+    .background{
+        background-image: url(https://media.gettyimages.com/id/502729165/photo/fast-food-meal-on-black-backdrop.jpg?s=612x612&w=gi&k=20&c=iKma1LB_s0OTva4--fbw-kPsO-3lyHkfyiqswGP1jUM=);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .head{
+        color: yellow;
+    }
+    .button{
+        background-color: yellow;
+        color: white;
+        border: yellow;
+        size: 10px;
+        padding: 10px;
+    }
+    .navbar{
+        display: flex;
+        color: white;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+    }
+    .bodyy{
+        color: white;
+        padding: 20px;
+        display: flex;
+        gap: 500px;
+    }
+    .image{
+        width: 100px;
+        height: 100px;
+        transition: width 2s, height 2s, transform 2s;
+        border-radius: 100px;
+    }
+    .image:hover{
+        width: 300px;
+        height: auto;
+        transform: rotate(180deg);
+    }
+    @media (max-width:800px)
+    {
+        .head{
+            text-align: center;
+            flex-direction: column;
+        }
+        .navbar{
+            flex-direction: column;
+            text-align: center;
+        }
+        .button{
+            flex-direction: column;
+            text-align: center;
+        }
+        .image{
+            text-align: center;
+            flex-direction: column;
+        }
+        .image:hover{
+            text-align: center;
+            flex-direction: column;
+        }
+
+    }
+</style>
+<body class="background">
+<div class="navbar">
+        <div class="head" ><h2><i class="fa-solid fa-utensils"></i>Restoran</h2></div>
+        <div class="navbar">
+            <p class="head">Home</p>
+            <p>About</p>
+            <p>Serivce</p>
+            <p>Menu</p>
+            <p>Pages</p>
+            <p>Contact</p>
+            <button class="button">Book Table</button>
+        </div>
+</div>   
+<div class="bodyy">
+    
+    <div><h1>Enjoy Our <br>Dilicious Meal</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, nihil modi fuga beatae, <br>
+        amet eos impedit enim doloremque earum tenetur eaque error. Quidem nobis dolores re <br>
+        rum modi voluptatibus! Rem, voluptatum.</p>
+        <button class="button">Book Table</button>
+    </div>
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/031/415/194/small/tasty-food-plate-on-a-black-background-ai-generated-photo.jpg" alt=""></div>
+</div>
+</body>
+</html>

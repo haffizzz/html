@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            background-color: rgb(233, 228, 228);
+            padding: 10px;
+            border: 10px #e8e8e8;
+            column-gap: 10px;
+            row-gap: 10px;
+            width: 400px;
+            margin: auto;
+        }
+        .a{
+            background-color: rgb(33, 174, 220);
+            padding: 10px;
+            font-size: 30px;
+            text-align: center;
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.3);
+            
+        }
+        .item{
+            grid-column-start: 1;
+            grid-column-end: 5;
+            background-color: white;
+            padding: 30px;
+        }
+        .item1{
+            grid-column-start: 1;
+            grid-column-end: 5;
+            background-color: rgb(3, 174, 220);
+            text-align: center;
+            padding: 15px;
+            font-size: 30px;
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+    <div class="container">
+        <div class="item"> </div>
+        <div class="a">1</div>
+        <div class="a">2</div>
+        <div class="a">3</div>
+        <div class="a">+</div>
+        <div class="a">4</div>
+        <div class="a">5</div>
+        <div class="a">6</div>
+        <div class="a">-</div>
+        <div class="a">7</div>
+        <div class="a">8</div>
+        <div class="a">9</div>
+        <div class="a">x</div>
+        <div class="a">CE</div>
+        <div class="a">0</div>
+        <div class="a">.</div>
+        <div class="a">/</div>
+        <div class="item1">=</div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hover example</title>
+</head>
+<style>
+    .content{
+        display: none;
+        background-color: bisque;
+        box-shadow: 2px 2px 2px black;
+        padding: 10px 90px;
+        width: 90px;
+
+    }
+    .dropdown{
+        display: inline;
+    }
+    .dropdown:hover .content{
+        display: block;
+    }
+</style>
+<body>
+    <div  class="dropdown">
+        <span>mouse over me</span>
+        <p class="content">hello world</p>
+    </div>
+</body>
+</html>
